@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head> <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1e1e2f">
+
+<body>
+
+<div class="app">
+    <div class="calculator">
+        <input type="text" id="display" disabled>
+
+        <div class="buttons">
+            <button onclick="toggleTheme()">🌙 / ☀️</button>
+            <button onclick="toggleDegRad()" id="mode">DEG</button>
+            <button onclick="memoryRecall()">MR</button>
+            <button onclick="memoryAdd()">M+</button>
+
+            <button onclick="sin()">sin</button>
+            <button onclick="cos()">cos</button>
+            <button onclick="log10()">log</button>
+            
+            <button onclick="tan()">tan</button>
+            <button onclick="square()">x²</button>
+            <button onclick="pie()">π</button>
+
+            <button onclick="asin()">sin⁻¹</button>
+            <button onclick="acos()">cos⁻¹</button>
+            <button onclick="atan()">tan⁻¹</button>
+
+            <button onclick="multiplicativeinverse()">x⁻¹</button>
+            <button onclick="euler()">e</button>
+            <button onclick="appendValue('**')">xʸ</button>
+            <button onclick="factorial()">!</button>
+            
+            <button onclick="appendValue('.')">.</button>
+            <button onclick="percentage()">%</button>
+
+            <button onclick="appendValue('/')">÷</button>
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+
+            <button onclick="appendValue('*')">×</button>
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+
+            <button onclick="appendValue('-')">−</button>
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button> 
+            <button onclick="appendValue('3')">3</button>
+
+            <button onclick="appendValue('+')">+</button>
+            <button onclick="appendValue('0')" class="zero">0</button>
+            <button onclick="clearDisplay()">C</button>
+            <button onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <div class="history">
+        <h3>History</h3>
+        <button onclick="clearHistory()">Clear History</button>
+
+        <ul id="historyList"></ul>
+    </div>
+</div>
+
+
+        
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
